@@ -1,4 +1,6 @@
-methods
+| Methods      |
+| ----------- | 
+| [GetCSRF](https://github.com/Sightem/RoPP/wiki/Methods#getcsrf)
 
 
 ***
