@@ -9,6 +9,7 @@
 
 **RoPP::Sesion::GetCSRF() → std::string**
 
+
 🔐 Retrieves the latest CSRF token issued for the cookie.
 
 [View Source](https://github.com/Sightem/RoPP/blob/644de45a6858c27f58ab29c2d19f1693b16742c9/RoPP/session.cpp#L5) 
