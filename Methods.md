@@ -1,5 +1,5 @@
-| Methods      |
-| ----------- | 
+| Session Class     |
+|  :----:  | 
 | [GetCSRF](https://github.com/Sightem/RoPP/wiki/Methods#getcsrf)
 
 
