@@ -1,7 +1,36 @@
-| Session Class     |
-|  :----:  | 
-| [GetCSRF](https://github.com/Sightem/RoPP/wiki/Methods#getcsrf)
+| Session Class                                                   |
+|  :----:                                                         |
+| [AcceptFriendRequest]()
+| [GetCSRF](https://github.com/Sightem/RoPP/wiki/Methods#getcsrf) |
 
+
+
+***
+### AcceptFriendRequest
+**RoPP::Session::AcceptFriendRequest(long UID) → void**
+
+🔐 Accept a user's friend request.
+
+**Parameters:**
+
+| Name        | Type        | Description |
+| :----:      | :----:      | :----:      |
+| UID         | `long`      | The ID of the user |
+
+[View Source](https://github.com/Sightem/RoPP/blob/644de45a6858c27f58ab29c2d19f1693b16742c9/RoPP/session.cpp#L258)
+
+Returns: `void`
+
+**Example:**
+```cpp
+#include "RoPP/ropp.h"
+
+int main()
+{
+    RoPP::Session session("your cookie");
+    session.AcceptFriendRequest(1);
+}
+```
 
 ***
 
@@ -26,7 +55,5 @@ int main()
     printf(session.GetCSRF().c_str());
 }
 ```
-
-
 
 ***
