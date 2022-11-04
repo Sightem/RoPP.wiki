@@ -1,6 +1,6 @@
-| Session Class                                                   |
-|  :----:                                                         |
-| [AcceptFriendRequest]()
+| Session Class                                                   | Asset Class |
+|  :----:                                                         |:----:       |
+| [AcceptFriendRequest]()                                         | [GetAssetInfo]() 
 | [GetCSRF](https://github.com/Sightem/RoPP/wiki/Methods#getcsrf) |
 
 
